@@ -1,0 +1,20 @@
+[package]
+name = "btclib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bigdecimal = "0.4.10"
+chrono = { version = "0.4.44", features = ["serde"] }
+ciborium = "0.2.2"
+ecdsa = { version = "0.16", features = ["signing", "verifying", "serde", "pem"] }
+hex = "0.4.3"
+k256 = { version = "0.13.4", features = ["serde", "pem"] }
+rand = "0.8.5"
+serde = { version = "1.0.228", features = ["derive"] }
+sha256 = "1.6.0"
+spki = { version = "0.7.3", features = ["pem"] }
+thiserror = "2.0.18"
+tokio = "1.50.0"
+uint = "0.10.0"
+uuid = { version = "1.22.0", features = ["v4", "serde"] }

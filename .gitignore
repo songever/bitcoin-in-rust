@@ -1,0 +1,4 @@
+/target
+*.pem
+*.cbor
+wallet_config.toml
